@@ -1,19 +1,82 @@
-# Portfólio · Beatriz Oliveira
+<div align="center">
 
-Meu site pessoal: objetivo, experiência, formação (ETEC e FATEC), cursos, habilidades e projetos, cada um com link para o site no ar e para o código.
+<img src="docs/foto.webp" alt="Foto de Beatriz Oliveira" width="160">
 
-Feito com HTML, CSS e JavaScript puros, sem bibliotecas. Tem tema claro e escuro (salvo no navegador), abas na trajetória, filtro de projetos com janela de detalhes, números animados, barra de progresso de leitura e botão para copiar o e-mail.
+# Beatriz Oliveira
 
-## Projetos que aparecem aqui
+**Analista de Automação · Desenvolvedora Web e Flutter**
 
-| Projeto | O que é | Site |
+Carapicuíba, SP · [Ver o portfólio](https://biabruna19.github.io/Portifolio/) · [Baixar currículo](curriculo.pdf)
+
+</div>
+
+---
+
+## Sobre mim
+
+Sou tecnóloga em Análise e Desenvolvimento de Sistemas pela FATEC e técnica pela ETEC. Hoje trabalho como **Analista de Automação na Regra 3**, criando sistemas e ferramentas que automatizam processos e integram plataformas.
+
+Gosto de transformar uma ideia em algo que dá para abrir e usar. Por isso todos os meus projetos têm um link para ver funcionando.
+
+**Objetivo:** atuar na área de tecnologia, contribuindo com o desenvolvimento de sistemas, automação de processos e soluções digitais, aplicando meus conhecimentos em programação e buscando constante evolução profissional.
+
+## Experiência
+
+**Analista de Automação · Regra 3**
+*Jul/2026 – atualmente*
+Criação de sistemas e ferramentas digitais, com foco na automação de processos, integração de plataformas e criação de soluções tecnológicas.
+
+## Formação
+
+| Curso | Instituição | Conclusão |
 |---|---|---|
-| [Éclat Joias](https://github.com/biabruna19/Eclat) | Loja de joias com carrinho, checkout e painel administrativo | [abrir](https://biabruna19.github.io/Eclat/) |
-| [Orelinhas](https://github.com/biabruna19/orelinhas) | App para encontrar pets perdidos (TCC), em Flutter | [abrir](https://biabruna19.github.io/orelinhas/) |
-| [Conexión Migratoria](https://github.com/biabruna19/Conexion-Migratoria) | Portal de acolhimento a imigrantes | [abrir](https://biabruna19.github.io/Conexion-Migratoria/) |
-| [Painel de Atendimento](https://github.com/biabruna19/Painel-de-atendimento) | Sistema de senhas para hospital com modo TV | [abrir](https://biabruna19.github.io/Painel-de-atendimento/) |
-| [Clima Brasil](https://github.com/biabruna19/App-Metereologico) | App de previsão do tempo, em Flutter | [abrir](https://biabruna19.github.io/App-Metereologico/) |
+| Tecnólogo em Análise e Desenvolvimento de Sistemas | FATEC Carapicuíba | 2026 |
+| Ensino Médio com Técnico em Análise e Desenvolvimento de Sistemas | ETEC Carapicuíba | 2024 |
 
-## Como abrir no computador
+## Cursos complementares
 
-Basta abrir o `index.html` no navegador.
+| Curso | Onde | Horas | Ano |
+|---|---|---|---|
+| JavaScript | Curso em Vídeo | 40h | 2026 |
+| Python | Meninas Programadoras (USP) | 48h | 2024 |
+| Linux | Cisco Networking Academy | 40h | 2024 |
+| Algoritmo | Curso em Vídeo | 40h | 2023 |
+| Introduction to IoT | Cisco Networking Academy | 30h | 2023 |
+| Aprendendo a Programar | Code IoT | 24h | 2023 |
+
+## Habilidades
+
+- **Front-end:** HTML, CSS, JavaScript, Figma
+- **Mobile:** Flutter, Dart, Riverpod
+- **Back-end e dados:** Python, SQL, MySQL, PHP, Supabase
+- **Ferramentas:** Git e GitHub, GitHub Actions, Linux, automação de processos
+- **Soft skills:** organização, proatividade, comunicação, aprendizado rápido, trabalho em equipe
+
+## Projetos
+
+| Projeto | O que é | Feito com | Links |
+|---|---|---|---|
+| **Éclat Joias** | Loja de joias completa: busca, sacola, checkout, área do cliente e painel administrativo | HTML, CSS, JavaScript | [site](https://biabruna19.github.io/Eclat/) · [código](https://github.com/biabruna19/Eclat) |
+| **Orelinhas** | App para encontrar pets perdidos (TCC), com IA que identifica a raça pela foto | Flutter, Dart, Supabase | [app](https://biabruna19.github.io/orelinhas/) · [código](https://github.com/biabruna19/orelinhas) |
+| **Conexión Migratoria** | Portal de acolhimento a imigrantes, com conteúdo em vários idiomas | HTML, CSS, JavaScript | [site](https://biabruna19.github.io/Conexion-Migratoria/) · [código](https://github.com/biabruna19/Conexion-Migratoria) |
+| **Painel de Atendimento** | Sistema de senhas para hospital, com chamada por voz no modo TV | HTML, CSS, JavaScript | [site](https://biabruna19.github.io/Painel-de-atendimento/) · [código](https://github.com/biabruna19/Painel-de-atendimento) |
+| **Clima Brasil** | Previsão do tempo com localização atual, 24 horas e 7 dias | Flutter, Dart | [app](https://biabruna19.github.io/App-Metereologico/) · [código](https://github.com/biabruna19/App-Metereologico) |
+
+## Este site
+
+<img src="docs/previa.webp" alt="Tela inicial do portfólio" width="100%">
+
+Feito com HTML, CSS e JavaScript puros, sem bibliotecas. Tem:
+
+- tema claro e escuro, que fica salvo no navegador;
+- cargo "digitado" na abertura e números que contam sozinhos;
+- trajetória em abas (experiência, educação e cursos);
+- projetos com filtro (Web e Flutter) e janela de detalhes;
+- botão que copia o e-mail e barra de progresso de leitura;
+- layout pensado também para o celular.
+
+Para ver no computador, basta abrir o `index.html` no navegador.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/beatriz-oliveira-759867294/) · [GitHub](https://github.com/biabruna19) · biabruna.1901@gmail.com

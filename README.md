@@ -1,8 +1,8 @@
 # Portfólio · Beatriz Oliveira
 
-Meu site pessoal, com quem eu sou, minha formação (ETEC e FATEC), o que eu sei usar e os meus projetos, cada um com link para o site no ar e para o código.
+Meu site pessoal: objetivo, experiência, formação (ETEC e FATEC), cursos, habilidades e projetos, cada um com link para o site no ar e para o código.
 
-Feito com HTML, CSS e JavaScript puros, com tema claro e escuro.
+Feito com HTML, CSS e JavaScript puros, sem bibliotecas. Tem tema claro e escuro (salvo no navegador), abas na trajetória, filtro de projetos com janela de detalhes, números animados, barra de progresso de leitura e botão para copiar o e-mail.
 
 ## Projetos que aparecem aqui
 

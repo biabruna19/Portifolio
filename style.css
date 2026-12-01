@@ -597,15 +597,19 @@ body.light .edu-content h3 {
 }
 
 .project-image img {
-  width: 90%;
-  /* Respiro lateral para a imagem não colar */
-  height: 90%;
-  object-fit: contain;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
   transition: 0.6s ease;
-  filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.4));
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.04);
 }
 
 .project-info {
+  flex: 1;
   padding: 20px;
   /* Padding reduzido para compactar */
   display: flex;
@@ -936,3 +940,24 @@ nav a:hover {
 
 }
 
+
+/* dois botões por projeto: site e código */
+.project-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.btn-site {
+  background: var(--purple);
+  border-color: var(--purple);
+}
+
+.project-grid {
+  align-items: stretch;
+}
+
+.project-card {
+  width: 100%;
+}

@@ -86,3 +86,7 @@ document.querySelectorAll('.typing-effect').forEach(text => {
     typeObserver.observe(text);
 
 });
+
+// ano atual no rodapé
+const anoAtual = document.getElementById('ano');
+if (anoAtual) anoAtual.textContent = new Date().getFullYear();

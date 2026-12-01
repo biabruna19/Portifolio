@@ -1,324 +1,184 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Beatriz Oliveira | Dev</title>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beatriz Oliveira | Desenvolvedora</title>
+  <meta name="description" content="Portfólio de Beatriz Oliveira: analista de automação e desenvolvedora web e Flutter.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="mesh-gradient"></div>
-  <div class="cursor-glow"></div>
+  <div class="fundo" aria-hidden="true"><span class="bolha b1"></span><span class="bolha b2"></span><span class="bolha b3"></span></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="progresso" aria-hidden="true"><span id="barraProgresso"></span></div>
 
- <header>
-  <div class="logo">BEATRIZ.DEV</div>
-  
-  <nav>
-    <a href="#sobre">SOBRE</a>
-    <a href="#academico">ACADÊMICO</a>
-    <a href="#conhecimentos">CONHECIMENTOS</a> 
-    <a href="#projetos">PROJETOS</a>
-    <a href="#contato">CONTATO</a>
-    
-    <button id="themeToggle" class="theme-btn">
-      <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
-      </svg>
-    </button>
-  </nav>
-
-  <div class="menu-toggle" id="mobile-menu">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
-</header>
+  <header class="topo" id="topo">
+    <a href="#inicio" class="logo">BEATRIZ<span>.DEV</span></a>
+    <nav id="menu" aria-label="Seções">
+      <a href="#sobre">Sobre</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="topo-acoes">
+      <button type="button" class="btn-icone" id="tema" aria-label="Alternar tema claro e escuro"></button>
+      <button type="button" class="btn-icone menu-cel" id="abrirMenu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
 
   <main>
-    <section id="sobre" class="hero-space">
-      <div class="hero-content">
-        
-        <div class="hero-text-area">
-          <p class="hero-greeting"><span class="typing-effect">Olá, eu sou</span></p>
-          <h1>BEATRIZ <span>OLIVEIRA</span></h1>
-          <h2 class="hero-role">Desenvolvedora Full Stack</h2>
-          
-          <p class="hero-mini-about">
-            Apaixonada por tecnologia e construção de <b>soluções digitais</b>. 
-            Busco transformar ideias complexas em experiências funcionais, 
-            intuitivas e bem estruturadas.
-          </p>
-
-          <div class="hero-buttons">
-            <a href="Currículo - Beatriz Oliveira (1).pdf" download="Curriculo_Beatriz_Oliveira.pdf" class="btn-primary">Baixar Currículo (PDF)</a>
-          </div>
-        </div>
-
-        <div class="hero-visual">
-          <div class="photo-container-circle">
-            <img src="foto profissional.jpeg" alt="Beatriz Oliveira" class="photo-main">
-            <div class="orbit-ring"></div>
-          </div>
+    <!-- INÍCIO -->
+    <section class="hero" id="inicio">
+      <div class="hero-texto">
+        <p class="ola">Olá, eu sou</p>
+        <h1>Beatriz <span class="grad">Oliveira</span></h1>
+        <p class="papel"><span id="papel">Analista de Automação</span><span class="cursor">|</span></p>
+        <p class="resumo">Crio sistemas e ferramentas digitais que <b>automatizam processos</b> e deixam o dia a dia mais simples, do site ao app.</p>
+        <ul class="chips-info">
+          <li><i data-icone="pino"></i>Carapicuíba, SP</li>
+          <li><i data-icone="maleta"></i>Regra 3</li>
+          <li><i data-icone="capelo"></i>FATEC · 2026</li>
+        </ul>
+        <div class="botoes">
+          <a href="#projetos" class="btn btn-cheio">Ver projetos <i data-icone="seta"></i></a>
+          <a href="curriculo.pdf" download="Curriculo_Beatriz_Oliveira.pdf" class="btn btn-vazado"><i data-icone="baixar"></i>Baixar currículo</a>
         </div>
       </div>
+      <div class="hero-foto">
+        <div class="anel" id="fotoTilt">
+          <img src="imagens/beatriz.webp" alt="Foto de Beatriz Oliveira" width="640" height="640">
+        </div>
+        <span class="disponivel"><i></i>Aberta a oportunidades</span>
+      </div>
+      <a href="#sobre" class="rolar" aria-label="Rolar para baixo"><span></span></a>
+    </section>
 
-     <section id="objetivo" class="section-container">
-  <h2 class="section-label">01. OBJETIVO</h2>
-  <div class="obj-interactive-content">
-    <p class="obj-text">
-      Atuar na área de Desenvolvimento de Sistemas, contribuindo com soluções tecnológicas eficientes e bem estruturadas, ao mesmo tempo em que busca constante evolução técnica, aprendizado contínuo e crescimento profissional em ambientes que valorizem inovação, colaboração e qualidade.
-    </p>
-  </div>
-</section>
-      <div class="scroll-indicator">
-        <span></span>
-        <div class="mouse"></div>
+    <!-- NÚMEROS -->
+    <section class="numeros" aria-label="Em números">
+      <div class="numero"><strong data-contar="5">0</strong><span>projetos publicados</span></div>
+      <div class="numero"><strong data-contar="6">0</strong><span>cursos complementares</span></div>
+      <div class="numero"><strong data-contar="222" data-sufixo="h">0</strong><span>de cursos</span></div>
+      <div class="numero"><strong data-contar="2">0</strong><span>formações em sistemas</span></div>
+    </section>
+
+    <!-- SOBRE / OBJETIVO -->
+    <section id="sobre" class="secao">
+      <p class="rotulo">01 · Objetivo</p>
+      <div class="objetivo revelar">
+        <p id="objetivoTexto">Atuar na área de tecnologia, contribuindo com o desenvolvimento de sistemas, automação de processos e soluções digitais, aplicando meus conhecimentos em programação e buscando constante evolução profissional.</p>
+      </div>
+      <ul class="soft revelar" aria-label="Soft skills">
+        <li>Organização</li><li>Proatividade</li><li>Comunicação</li><li>Aprendizado rápido</li><li>Trabalho em equipe</li>
+      </ul>
+    </section>
+
+    <!-- TRAJETÓRIA -->
+    <section id="trajetoria" class="secao">
+      <p class="rotulo">02 · Trajetória</p>
+      <h2 class="titulo">Experiência, formação e <span class="grad">cursos</span></h2>
+      <div class="abas" role="tablist" aria-label="Trajetória">
+        <button role="tab" aria-selected="true" data-aba="exp"><i data-icone="maleta"></i>Experiência</button>
+        <button role="tab" aria-selected="false" data-aba="edu"><i data-icone="capelo"></i>Educação</button>
+        <button role="tab" aria-selected="false" data-aba="cur"><i data-icone="livro"></i>Cursos</button>
+        <span class="aba-marcador" aria-hidden="true"></span>
+      </div>
+
+      <div class="painel-aba ativo" id="aba-exp" role="tabpanel">
+        <ol class="linha-tempo">
+          <li class="revelar">
+            <span class="ponto atual"></span>
+            <div class="cartao">
+              <span class="periodo">Jul/2026 – atualmente</span>
+              <h3>Analista de Automação</h3>
+              <p class="onde">Regra 3</p>
+              <p>Criação de sistemas e ferramentas digitais, com foco na automação de processos, integração de plataformas e criação de soluções tecnológicas.</p>
+              <ul class="tags"><li>Automação</li><li>Integrações</li><li>Sistemas internos</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="painel-aba" id="aba-edu" role="tabpanel" hidden>
+        <ol class="linha-tempo">
+          <li class="revelar">
+            <span class="ponto"></span>
+            <div class="cartao">
+              <span class="periodo">Concluído em 2026</span>
+              <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+              <p class="onde">FATEC · Carapicuíba</p>
+            </div>
+          </li>
+          <li class="revelar">
+            <span class="ponto"></span>
+            <div class="cartao">
+              <span class="periodo">Concluído em 2024</span>
+              <h3>Ensino Médio com Habilitação Técnica em Análise e Desenvolvimento de Sistemas</h3>
+              <p class="onde">ETEC · Carapicuíba</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="painel-aba" id="aba-cur" role="tabpanel" hidden>
+        <div class="cursos">
+          <article class="curso revelar"><span class="ano">2026</span><h3>JavaScript</h3><p>Curso em Vídeo</p><div class="horas" style="--h:40"><span></span></div><small>40 horas</small></article>
+          <article class="curso revelar"><span class="ano">2024</span><h3>Python</h3><p>Meninas Programadoras (USP)</p><div class="horas" style="--h:48"><span></span></div><small>48 horas</small></article>
+          <article class="curso revelar"><span class="ano">2024</span><h3>Linux</h3><p>Cisco Networking Academy</p><div class="horas" style="--h:40"><span></span></div><small>40 horas</small></article>
+          <article class="curso revelar"><span class="ano">2023</span><h3>Algoritmo</h3><p>Curso em Vídeo</p><div class="horas" style="--h:40"><span></span></div><small>40 horas</small></article>
+          <article class="curso revelar"><span class="ano">2023</span><h3>Introduction to IoT</h3><p>Cisco Networking Academy</p><div class="horas" style="--h:30"><span></span></div><small>30 horas</small></article>
+          <article class="curso revelar"><span class="ano">2023</span><h3>Aprendendo a Programar</h3><p>Code IoT</p><div class="horas" style="--h:24"><span></span></div><small>24 horas</small></article>
+        </div>
       </div>
     </section>
 
-    <section id="academico" class="fluid-section">
-
-      <h2 class="section-label">02. ACADÊMICO</h2>
-
-      <div class="academic-split">
-
-        <div class="edu-column">
-
-          <div class="edu-content">
-
-            <h3>ETEC</h3>
-
-            <p class="edu-tag">Técnico em Desenvolvimento de Sistemas</p>
-            <div class="edu-status">Concluído - 2024</div>
-
-            <p class="edu-description">
-
-              Ensino Médio Técnico, com duração de três anos, voltado à formação em lógica de programação, desenvolvimento web, banco de dados e execução de projetos práticos.
-            </p>
-
-          </div>
-
-        </div>
-
-        <div class="vertical-divider"></div>
-
-        <div class="edu-column">
-
-          <div class="edu-content">
-
-            <h3>FATEC</h3>
-
-            <p class="edu-tag">Graduação em Desenvolvimento de Sistemas</p>
-            <div class="edu-status">Cursando</div>
-
-            <p class="edu-description">
-
-              Graduação em andamento com foco no aprofundamento técnico, na aplicação prática dos conhecimentos e na formação profissional voltada ao mercado de tecnologia.
-
-            </p>
-
-          </div>
-
-        </div>
-
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="secao">
+      <p class="rotulo">03 · Habilidades</p>
+      <h2 class="titulo">O que eu <span class="grad">uso</span></h2>
+      <div class="grupos">
+        <div class="grupo revelar spot"><h3><i data-icone="codigo"></i>Front-end</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Figma</li></ul></div>
+        <div class="grupo revelar spot"><h3><i data-icone="celular"></i>Mobile</h3><ul><li>Flutter</li><li>Dart</li><li>Riverpod</li></ul></div>
+        <div class="grupo revelar spot"><h3><i data-icone="banco"></i>Back-end e dados</h3><ul><li>Python</li><li>SQL</li><li>MySQL</li><li>PHP</li><li>Supabase</li></ul></div>
+        <div class="grupo revelar spot"><h3><i data-icone="ferramenta"></i>Ferramentas</h3><ul><li>Git e GitHub</li><li>GitHub Actions</li><li>Linux</li><li>Automação de processos</li></ul></div>
       </div>
-
     </section>
 
-  <section id="conhecimentos" class="fluid-section">
-  <h2 class="section-label">03. CONHECIMENTOS</h2>
-  <div class="mini-knowledge-wrapper">
-    
-    <div class="mini-card">
-      <i data-lucide="code-2"></i>
-      <span>HTML5</span>
-    </div>
-
-    <div class="mini-card">
-      <i data-lucide="palette"></i>
-      <span>CSS3</span>
-    </div>
-
-    <div class="mini-card">
-      <i data-lucide="terminal"></i>
-      <span>JAVASCRIPT</span>
-    </div>
-
-    <div class="mini-card">
-      <i data-lucide="binary"></i>
-      <span>PYTHON</span>
-    </div>
-
-    <div class="mini-card">
-      <i data-lucide="database"></i>
-      <span>SQL</span>
-    </div>
-
-    <div class="mini-card">
-      <i data-lucide="smartphone"></i>
-      <span>FLUTTER</span>
-    </div>
-
-    <div class="mini-card">
-      <i data-lucide="target"></i>
-      <span>DART</span>
-    </div>
-
-    <div class="mini-card">
-      <i data-lucide="server"></i>
-      <span>SUPABASE</span>
-    </div>
-
-    <div class="mini-card">
-      <i data-lucide="git-branch"></i>
-      <span>GIT</span>
-    </div>
-
-    <div class="mini-card">
-      <i data-lucide="figma"></i>
-      <span>FIGMA</span>
-    </div>
-
-  </div>
-</section>
-
-<section id="projetos">
-  <h2 class="section-label">04. PROJETOS</h2>
-  
-  <div class="project-grid">
-
-    <div class="project-card">
-      <a class="project-image" href="https://biabruna19.github.io/Eclat/" target="_blank" rel="noopener">
-        <img src="imagens/eclat.webp" alt="Tela do projeto Éclat Joias" loading="lazy">
-      </a>
-      <div class="project-info">
-        <div class="card-header">
-          <span class="card-num">01</span>
-          <h3>Éclat Joias</h3>
-        </div>
-        <p>Loja de joias completa: vitrine com busca, página de produto com tamanho do anel e gravação, sacola, checkout, área do cliente e painel administrativo de estoque e pedidos.</p>
-        <div class="techs">HTML • CSS • JAVASCRIPT • TESTES E2E • CI</div>
-        <div class="project-links">
-          <a href="https://biabruna19.github.io/Eclat/" class="btn-git btn-site" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg> Ver site</a>
-          <a href="https://github.com/biabruna19/Eclat" class="btn-git" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Ver código</a>
-        </div>
+    <!-- PROJETOS -->
+    <section id="projetos" class="secao">
+      <p class="rotulo">04 · Projetos</p>
+      <h2 class="titulo">Feitos para <span class="grad">usar</span></h2>
+      <div class="filtros" role="group" aria-label="Filtrar projetos">
+        <button class="ativo" data-filtro="todos">Todos <small>5</small></button>
+        <button data-filtro="web">Web <small>3</small></button>
+        <button data-filtro="flutter">Flutter <small>2</small></button>
       </div>
-    </div>
+      <div class="grade-projetos" id="gradeProjetos"></div>
+    </section>
 
-    <div class="project-card">
-      <a class="project-image" href="https://biabruna19.github.io/orelinhas/" target="_blank" rel="noopener">
-        <img src="imagens/orelinhas.webp" alt="Tela do projeto Orelinhas" loading="lazy">
-      </a>
-      <div class="project-info">
-        <div class="card-header">
-          <span class="card-num">02</span>
-          <h3>Orelinhas</h3>
-        </div>
-        <p>App para encontrar pets perdidos (meu TCC). Mural de alertas com mapa, cadastro com foto e IA que sugere a raça e avisa o dono quando alguém encontra um pet parecido.</p>
-        <div class="techs">FLUTTER • DART • RIVERPOD • SUPABASE</div>
-        <div class="project-links">
-          <a href="https://biabruna19.github.io/orelinhas/" class="btn-git btn-site" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg> Ver site</a>
-          <a href="https://github.com/biabruna19/orelinhas" class="btn-git" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Ver código</a>
-        </div>
+    <!-- CONTATO -->
+    <section id="contato" class="secao contato">
+      <p class="rotulo">05 · Contato</p>
+      <h2 class="titulo">Vamos <span class="grad">conversar?</span></h2>
+      <p class="contato-sub">Estou aberta a oportunidades em desenvolvimento e automação.</p>
+      <div class="contatos">
+        <button type="button" class="contato-cartao spot" id="copiarEmail"><i data-icone="email"></i><span>E-mail</span><strong>biabruna.1901@gmail.com</strong><em>Clique para copiar</em></button>
+        <a class="contato-cartao spot" href="https://www.linkedin.com/in/beatriz-oliveira-759867294/" target="_blank" rel="noopener"><i data-icone="linkedin"></i><span>LinkedIn</span><strong>beatriz-oliveira</strong><em>Abrir perfil</em></a>
+        <a class="contato-cartao spot" href="https://github.com/biabruna19" target="_blank" rel="noopener"><i data-icone="github"></i><span>GitHub</span><strong>biabruna19</strong><em>Ver repositórios</em></a>
+        <a class="contato-cartao spot" href="https://wa.me/5511966091768" target="_blank" rel="noopener"><i data-icone="whats"></i><span>WhatsApp</span><strong>(11) 96609-1768</strong><em>Mandar mensagem</em></a>
       </div>
-    </div>
-
-    <div class="project-card">
-      <a class="project-image" href="https://biabruna19.github.io/Conexion-Migratoria/" target="_blank" rel="noopener">
-        <img src="imagens/conexion.webp" alt="Tela do projeto Conexión Migratoria" loading="lazy">
-      </a>
-      <div class="project-info">
-        <div class="card-header">
-          <span class="card-num">03</span>
-          <h3>Conexión Migratoria</h3>
-        </div>
-        <p>Portal de acolhimento a imigrantes: mapa dos estados, leis e documentos, vagas, cursos e contatos úteis, com conteúdo em vários idiomas.</p>
-        <div class="techs">HTML • CSS • JAVASCRIPT • JSON</div>
-        <div class="project-links">
-          <a href="https://biabruna19.github.io/Conexion-Migratoria/" class="btn-git btn-site" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg> Ver site</a>
-          <a href="https://github.com/biabruna19/Conexion-Migratoria" class="btn-git" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Ver código</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <a class="project-image" href="https://biabruna19.github.io/Painel-de-atendimento/" target="_blank" rel="noopener">
-        <img src="imagens/painel.webp" alt="Tela do projeto Painel de Atendimento" loading="lazy">
-      </a>
-      <div class="project-info">
-        <div class="card-header">
-          <span class="card-num">04</span>
-          <h3>Painel de Atendimento</h3>
-        </div>
-        <p>Sistema de senhas para hospital: fila em tempo real, chamada por voz no modo TV, agendamento de consultas e opções de acessibilidade.</p>
-        <div class="techs">HTML • CSS • JAVASCRIPT • WEB SPEECH API</div>
-        <div class="project-links">
-          <a href="https://biabruna19.github.io/Painel-de-atendimento/" class="btn-git btn-site" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg> Ver site</a>
-          <a href="https://github.com/biabruna19/Painel-de-atendimento" class="btn-git" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Ver código</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <a class="project-image" href="https://biabruna19.github.io/App-Metereologico/" target="_blank" rel="noopener">
-        <img src="imagens/clima.webp" alt="Tela do projeto Clima Brasil" loading="lazy">
-      </a>
-      <div class="project-info">
-        <div class="card-header">
-          <span class="card-num">05</span>
-          <h3>Clima Brasil</h3>
-        </div>
-        <p>App de previsão do tempo com localização atual, previsão de 24 horas e 7 dias, favoritos e histórico salvos no aparelho.</p>
-        <div class="techs">FLUTTER • DART • API REST • TESTES</div>
-        <div class="project-links">
-          <a href="https://biabruna19.github.io/App-Metereologico/" class="btn-git btn-site" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg> Ver site</a>
-          <a href="https://github.com/biabruna19/App-Metereologico" class="btn-git" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg> Ver código</a>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
+    </section>
   </main>
 
- <footer id="contato">
-  <div class="footer-container">
-    <div class="footer-brand">
-      <div class="logo">BEATRIZ.DEV</div>
-      <p>Transformando ideias em código e experiências digitais.</p>
-    </div>
+  <footer class="rodape">
+    <p><span class="logo">BEATRIZ<span>.DEV</span></span> · Transformando ideias em código.</p>
+    <p>&copy; <span id="ano">2026</span> Beatriz Bruna Martins de Oliveira</p>
+  </footer>
 
-    <div class="footer-info">
-      <h3>CONTATO</h3>
-      <p> Beatriz Bruna Martins de Oliveira</p>
-      <a href="mailto:biabruna.1901@gmail.com" class="footer-link">
-        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-        biabruna.1901@gmail.com
-      </a>
-      <a href="https://wa.me/5511966091768" target="_blank" class="footer-link">
-        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-        (11) 96609-1768
-      </a>
-    </div>
-
-    <div class="footer-social">
-      <h3>REDES</h3>
-      <div class="social-links">
-        <a href="https://github.com/biabruna19" target="_blank" aria-label="GitHub">
-          <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="24" width="24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-        </a>
-        <a href="https://www.linkedin.com/in/beatriz-oliveira-759867294/" target="_blank" aria-label="LinkedIn">
-          <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" height="24" width="24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-        </a>
-      </div>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <p>&copy; <span id="ano">2026</span> Beatriz Oliveira. Todos os direitos reservados.</p>
-  </div>
-</footer>
+  <dialog class="janela" id="janelaProjeto" aria-labelledby="janelaTitulo"></dialog>
+  <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
 </body>

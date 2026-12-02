@@ -48,15 +48,15 @@ Criação de sistemas e ferramentas digitais, com foco na automação de process
 
 - **Front-end:** HTML, CSS, JavaScript, Figma
 - **Mobile:** Flutter, Dart, Riverpod
-- **Back-end e dados:** Python, SQL, MySQL, PHP, Supabase
-- **Ferramentas:** Git e GitHub, GitHub Actions, Linux, automação de processos
+- **Back-end e dados:** Node.js, TypeScript, Express, PostgreSQL, Prisma, Python, SQL, MySQL, PHP, Supabase
+- **Ferramentas:** Git e GitHub, GitHub Actions, Docker, Linux, automação de processos
 - **Soft skills:** organização, proatividade, comunicação, aprendizado rápido, trabalho em equipe
 
 ## Projetos
 
 | Projeto | O que é | Feito com | Links |
 |---|---|---|---|
-| **Éclat Joias** | Loja de joias completa: busca, sacola, checkout, área do cliente e painel administrativo | HTML, CSS, JavaScript | [site](https://biabruna19.github.io/Eclat/) · [código](https://github.com/biabruna19/Eclat) |
+| **Éclat Joias** | Loja de joias **full stack**: site, API REST e banco no ar, com checkout, área do cliente e painel administrativo | Node.js, TypeScript, Express, PostgreSQL, Docker | [site](https://biabruna19.github.io/Eclat/) · [API](https://eclat-api-zlqb.onrender.com/docs) · [código](https://github.com/biabruna19/Eclat) |
 | **Orelinhas** | App para encontrar pets perdidos (TCC), com IA que identifica a raça pela foto | Flutter, Dart, Supabase | [app](https://biabruna19.github.io/orelinhas/) · [código](https://github.com/biabruna19/orelinhas) |
 | **Conexión Migratoria** | Portal de acolhimento a imigrantes, com conteúdo em vários idiomas | HTML, CSS, JavaScript | [site](https://biabruna19.github.io/Conexion-Migratoria/) · [código](https://github.com/biabruna19/Conexion-Migratoria) |
 | **Painel de Atendimento** | Sistema de senhas para hospital, com chamada por voz no modo TV | HTML, CSS, JavaScript | [site](https://biabruna19.github.io/Painel-de-atendimento/) · [código](https://github.com/biabruna19/Painel-de-atendimento) |

@@ -288,9 +288,11 @@ nav a.ativo { color: var(--texto); background: var(--vidro-2); }
   .destaques { grid-template-columns: 1fr; }
   .janela-corpo { padding: 24px; }
 }
+/* "reduzir animações": para só o que se mexe sozinho o tempo todo */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; }
-  .revelar { opacity: 1; transform: none; }
+  html { scroll-behavior: auto; }
+  .bolha, .selo, .rolar span, .disponivel i, .ponto.atual::before { animation: none; }
+  .anel { animation-duration: 30s; }
 }
 .disponivel { bottom: -54px; }
 .linha-tempo .tags li { margin: 0; }

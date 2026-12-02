@@ -129,8 +129,12 @@ janela.addEventListener('click', (e) => { if (e.target === janela) janela.close(
 // INTERAÇÕES GERAIS
 // =========================================
 desenharIcones();
-const semMovimento = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const toque = matchMedia('(hover: none)').matches;
+// Com "reduzir animações" ligado no sistema, só os movimentos contínuos do fundo param (no CSS).
+// As interações (cargo digitado, efeito 3D, números, abas) continuam funcionando.
+const semMovimento = false;
+// Efeitos de mouse: valem sempre que o movimento vem de um mouse (inclusive em notebook com tela de toque)
+const toque = false;
+const ehMouse = (e) => e.pointerType !== 'touch';
 
 // tema claro/escuro, lembrado no navegador
 const botaoTema = document.getElementById('tema');
@@ -164,7 +168,7 @@ addEventListener('scroll', aoRolar, { passive: true });
 
 // brilho que segue o mouse
 const brilho = document.querySelector('.cursor-glow');
-if (!toque) addEventListener('pointermove', (e) => { brilho.style.left = `${e.clientX}px`; brilho.style.top = `${e.clientY}px`; });
+if (!toque) addEventListener('pointermove', (e) => { if (!ehMouse(e)) return; brilho.style.left = `${e.clientX}px`; brilho.style.top = `${e.clientY}px`; });
 document.addEventListener('pointermove', (e) => {
   const el = e.target.closest('.spot');
   if (!el) return;
@@ -195,6 +199,7 @@ const foto = document.getElementById('fotoTilt');
 if (!toque && !semMovimento) {
   const area = foto.parentElement;
   area.addEventListener('pointermove', (e) => {
+    if (!ehMouse(e)) return;
     const r = area.getBoundingClientRect();
     const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
     foto.style.transform = `perspective(900px) rotateY(${x * 14}deg) rotateX(${-y * 14}deg)`;
@@ -205,6 +210,7 @@ if (!toque && !semMovimento) {
 // cartões de projeto com efeito 3D
 if (!toque && !semMovimento) {
   grade.addEventListener('pointermove', (e) => {
+    if (!ehMouse(e)) return;
     const c = e.target.closest('.projeto'); if (!c) return;
     const r = c.getBoundingClientRect();
     const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;

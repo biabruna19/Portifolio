@@ -32,12 +32,12 @@ const desenharIcones = (raiz = document) => raiz.querySelectorAll('i[data-icone]
 // =========================================
 const PROJETOS = [
   {
-    id: 'eclat', nome: 'Éclat Joias', tipo: 'web', rotulo: 'Web', ano: '2026', destaque: true,
-    resumo: 'Loja de joias completa, do catálogo ao painel administrativo.',
-    descricao: 'E-commerce com vitrine, busca com sugestões, página de produto com tamanho do anel e gravação personalizada, sacola, checkout com embalagem de presente, área do cliente e painel administrativo de estoque e pedidos.',
-    destaques: ['Busca com sugestões enquanto digita', 'Painel administrativo de estoque e pedidos', 'Testes automatizados de ponta a ponta', 'Publicação automática com GitHub Actions'],
-    stack: ['HTML', 'CSS', 'JavaScript', 'Playwright', 'GitHub Actions'],
-    site: 'https://biabruna19.github.io/Eclat/', codigo: 'https://github.com/biabruna19/Eclat',
+    id: 'eclat', nome: 'Éclat Joias', tipo: 'web', rotulo: 'Full stack', ano: '2026', destaque: true,
+    resumo: 'Loja de joias full stack: site, API REST e banco PostgreSQL no ar.',
+    descricao: 'E-commerce completo: vitrine com busca, produto com tamanho do anel e gravação, sacola, checkout, área do cliente e painel administrativo. Por trás, uma API REST em Node.js e TypeScript com PostgreSQL, que calcula preços e baixa o estoque em transação, publicada no Render com Docker.',
+    destaques: ['API REST em Node.js, TypeScript e Express', 'PostgreSQL com Prisma e migrations', 'Login com JWT e senhas com bcrypt', 'Estoque baixado em transação (sem venda dupla)', '40 testes da API + testes de ponta a ponta', 'Docker, CI no GitHub Actions e deploy no Render'],
+    stack: ['Node.js', 'TypeScript', 'Express', 'PostgreSQL', 'Prisma', 'Docker', 'JavaScript'],
+    site: 'https://biabruna19.github.io/Eclat/', codigo: 'https://github.com/biabruna19/Eclat', api: 'https://eclat-api-zlqb.onrender.com/docs',
   },
   {
     id: 'orelinhas', nome: 'Orelinhas', tipo: 'flutter', rotulo: 'Flutter · TCC', ano: '2026', destaque: true,
@@ -116,6 +116,7 @@ const abrirProjeto = (id) => {
       <div class="botoes">
         <a class="btn btn-cheio" href="${p.site}" target="_blank" rel="noopener">Abrir o projeto ${icone('externo')}</a>
         <a class="btn btn-vazado" href="${p.codigo}" target="_blank" rel="noopener">${icone('github')} Ver código</a>
+        ${p.api ? `<a class="btn btn-vazado" href="${p.api}" target="_blank" rel="noopener">${icone('banco')} Documentação da API</a>` : ''}
       </div>
     </div>`;
   janela.querySelector('.fechar-janela').addEventListener('click', () => janela.close());

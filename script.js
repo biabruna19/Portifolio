@@ -40,6 +40,14 @@ const PROJETOS = [
     site: 'https://biabruna19.github.io/Eclat/', codigo: 'https://github.com/biabruna19/Eclat', api: 'https://eclat-api-zlqb.onrender.com/docs',
   },
   {
+    id: 'cardapio', nome: 'Alexia Vitória · Confeitaria', tipo: 'web', rotulo: 'Web · Firebase', ano: '2026', destaque: true,
+    resumo: 'Cardápio e encomendas pelo WhatsApp, com painel para a confeiteira.',
+    descricao: 'Site para uma confeiteira artesanal. O cliente monta o pedido em etapas (tipo de pedido, massa e tamanho, recheios, decoração e docinhos), vê o total na hora e envia pronto pelo WhatsApp. A dona tem uma área com login para cuidar do cardápio, dos preços e das regras sem mexer em código.',
+    destaques: ['Pedido em etapas com validação e total em tempo real', 'Envio formatado para o WhatsApp da loja', 'Painel com CRUD de categorias, itens e tipos de pedido', 'Regras personalizadas: taxas, descontos, mínimo e avisos', 'Login e banco no Firebase, com regras de segurança', 'Deploy automático na Vercel'],
+    stack: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Firestore', 'Vercel'],
+    site: 'https://alexia-confeitaria.vercel.app', codigo: 'https://github.com/biabruna19/Cardapio-de-Doces',
+  },
+  {
     id: 'orelinhas', nome: 'Orelinhas', tipo: 'flutter', rotulo: 'Flutter · TCC', ano: '2026', destaque: true,
     resumo: 'App para reencontrar pets perdidos, com IA que reconhece a raça.',
     descricao: 'Meu TCC. Mural de pets perdidos e encontrados com mapa, cadastro com foto e uma IA que sugere a raça pela imagem e avisa o dono quando alguém cadastra um pet parecido.',

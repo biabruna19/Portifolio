@@ -57,11 +57,11 @@ Criação de sistemas e ferramentas digitais, com foco na automação de process
 | Projeto | O que é | Feito com | Links |
 |---|---|---|---|
 | **Éclat Joias** | Loja de joias **full stack**: site, API REST e banco no ar, com checkout, área do cliente e painel administrativo | Node.js, TypeScript, Express, PostgreSQL, Docker | [site](https://biabruna19.github.io/Eclat/) · [API](https://eclat-api-zlqb.onrender.com/docs) · [código](https://github.com/biabruna19/Eclat) |
-| **Alexia Vitória · Confeitaria** | Cardápio e encomendas pelo WhatsApp: pedido em etapas com total na hora e **painel com login** para a confeiteira editar cardápio, preços e regras | HTML, CSS, JavaScript, Firebase, Vercel | [site](https://alexia-confeitaria.vercel.app) · [código](https://github.com/biabruna19/Cardapio-de-Doces) |
 | **Orelinhas** | App para encontrar pets perdidos (TCC), com IA que identifica a raça pela foto | Flutter, Dart, Supabase | [app](https://biabruna19.github.io/orelinhas/) · [código](https://github.com/biabruna19/orelinhas) |
 | **Conexión Migratoria** | Portal de acolhimento a imigrantes, com conteúdo em vários idiomas | HTML, CSS, JavaScript | [site](https://biabruna19.github.io/Conexion-Migratoria/) · [código](https://github.com/biabruna19/Conexion-Migratoria) |
 | **Painel de Atendimento** | Sistema de senhas para hospital, com chamada por voz no modo TV | HTML, CSS, JavaScript | [site](https://biabruna19.github.io/Painel-de-atendimento/) · [código](https://github.com/biabruna19/Painel-de-atendimento) |
 | **Clima Brasil** | Previsão do tempo com localização atual, 24 horas e 7 dias | Flutter, Dart | [app](https://biabruna19.github.io/App-Metereologico/) · [código](https://github.com/biabruna19/App-Metereologico) |
+| **Alexia Vitória · Confeitaria** | *Freelance:* site feito sob encomenda para a confeiteira **Alexia Vitória**, com cardápio, pedido em etapas enviado pelo WhatsApp e **painel com login** para ela editar cardápio, preços e regras | HTML, CSS, JavaScript, Firebase, Vercel | [site](https://alexia-confeitaria.vercel.app) · [código](https://github.com/biabruna19/Cardapio-de-Doces) |
 
 ## Este site
 

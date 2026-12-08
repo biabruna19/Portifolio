@@ -40,14 +40,6 @@ const PROJETOS = [
     site: 'https://biabruna19.github.io/Eclat/', codigo: 'https://github.com/biabruna19/Eclat', api: 'https://eclat-api-zlqb.onrender.com/docs',
   },
   {
-    id: 'cardapio', nome: 'Alexia Vitória · Confeitaria', tipo: 'web', rotulo: 'Web · Firebase', ano: '2026', destaque: true,
-    resumo: 'Cardápio e encomendas pelo WhatsApp, com painel para a confeiteira.',
-    descricao: 'Site para uma confeiteira artesanal. O cliente monta o pedido em etapas (tipo de pedido, massa e tamanho, recheios, decoração e docinhos), vê o total na hora e envia pronto pelo WhatsApp. A dona tem uma área com login para cuidar do cardápio, dos preços e das regras sem mexer em código.',
-    destaques: ['Pedido em etapas com validação e total em tempo real', 'Envio formatado para o WhatsApp da loja', 'Painel com CRUD de categorias, itens e tipos de pedido', 'Regras personalizadas: taxas, descontos, mínimo e avisos', 'Login e banco no Firebase, com regras de segurança', 'Deploy automático na Vercel'],
-    stack: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Firestore', 'Vercel'],
-    site: 'https://alexia-confeitaria.vercel.app', codigo: 'https://github.com/biabruna19/Cardapio-de-Doces',
-  },
-  {
     id: 'orelinhas', nome: 'Orelinhas', tipo: 'flutter', rotulo: 'Flutter · TCC', ano: '2026', destaque: true,
     resumo: 'App para reencontrar pets perdidos, com IA que reconhece a raça.',
     descricao: 'Meu TCC. Mural de pets perdidos e encontrados com mapa, cadastro com foto e uma IA que sugere a raça pela imagem e avisa o dono quando alguém cadastra um pet parecido.',
@@ -79,6 +71,14 @@ const PROJETOS = [
     stack: ['Flutter', 'Dart', 'API REST', 'Testes'],
     site: 'https://biabruna19.github.io/App-Metereologico/', codigo: 'https://github.com/biabruna19/App-Metereologico',
   },
+  {
+    id: 'cardapio', nome: 'Alexia Vitória · Confeitaria', tipo: 'web', rotulo: 'Freelance · Web', ano: '2026',
+    resumo: 'Feito para a confeiteira Alexia Vitória: cardápio, pedidos pelo WhatsApp e painel.',
+    descricao: 'Projeto feito sob encomenda para a confeiteira Alexia Vitória. O cliente monta o pedido em etapas (tipo de pedido, massa e tamanho, recheios, decoração e docinhos), vê o total na hora e envia pronto pelo WhatsApp. A dona tem uma área com login para cuidar do cardápio, dos preços e das regras sem mexer em código.',
+    destaques: ['Pedido em etapas com validação e total em tempo real', 'Envio formatado para o WhatsApp da loja', 'Painel com CRUD de categorias, itens e tipos de pedido', 'Regras personalizadas: taxas, descontos, mínimo e avisos', 'Login e banco no Firebase, com regras de segurança', 'Deploy automático na Vercel'],
+    stack: ['HTML', 'CSS', 'JavaScript', 'Firebase', 'Firestore', 'Vercel'],
+    site: 'https://alexia-confeitaria.vercel.app', codigo: 'https://github.com/biabruna19/Cardapio-de-Doces',
+  },
 ];
 
 const grade = document.getElementById('gradeProjetos');
@@ -96,6 +96,17 @@ grade.innerHTML = PROJETOS.map((p) => `
     </div>
   </article>`).join('');
 
+// mantém a grade sem buracos: a última linha de cards comuns se ajusta
+const ajustarGrade = () => {
+  const vis = [...grade.querySelectorAll('.projeto:not(.escondido)')];
+  vis.forEach((c) => c.classList.remove('meio', 'largo'));
+  const comuns = vis.filter((c) => !c.classList.contains('destaque'));
+  const sobra = comuns.length % 3;
+  if (sobra === 1) comuns.at(-1).classList.add('largo');
+  if (sobra === 2) comuns.slice(-2).forEach((c) => c.classList.add('meio'));
+};
+ajustarGrade();
+
 // filtros
 document.querySelectorAll('.filtros button').forEach((b) => b.addEventListener('click', () => {
   document.querySelectorAll('.filtros button').forEach((x) => x.classList.toggle('ativo', x === b));
@@ -104,8 +115,9 @@ document.querySelectorAll('.filtros button').forEach((b) => b.addEventListener('
     const mostra = f === 'todos' || card.dataset.tipo === f;
     card.classList.toggle('escondido', !mostra);
     if (mostra) { card.classList.remove('visivel'); card.style.setProperty('--atraso', `${i * 0.06}s`); requestAnimationFrame(() => requestAnimationFrame(() => card.classList.add('visivel'))); }
-    card.classList.toggle('destaque', f === 'todos' && PROJETOS.find((p) => p.id === card.dataset.id).destaque);
+    card.classList.toggle('destaque', f === 'todos' && !!PROJETOS.find((p) => p.id === card.dataset.id).destaque);
   });
+  ajustarGrade();
 }));
 
 // janela de detalhes

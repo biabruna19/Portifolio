@@ -205,6 +205,7 @@ nav a.ativo { color: var(--texto); background: var(--vidro-2); }
 .grade-projetos { display: grid; grid-template-columns: repeat(6, 1fr); gap: 22px; }
 .projeto { grid-column: span 2; display: flex; flex-direction: column; border-radius: var(--raio); border: 1px solid var(--borda); background: var(--vidro); overflow: hidden; transform-style: preserve-3d; transition: transform .2s ease-out, border-color .3s, box-shadow .3s, opacity .4s; cursor: pointer; }
 .projeto.destaque { grid-column: span 3; }
+.projeto.cheio { grid-column: span 6; }
 @media (min-width: 1001px) {
   .projeto.meio { grid-column: span 3; }
   .projeto.largo { grid-column: span 6; }
@@ -268,6 +269,7 @@ nav a.ativo { color: var(--texto); background: var(--vidro-2); }
   .grupos, .contatos { grid-template-columns: repeat(2, 1fr); }
   .cursos { grid-template-columns: repeat(2, 1fr); }
   .projeto, .projeto.destaque { grid-column: span 3; }
+  .projeto.cheio { grid-column: span 6; }
   .numeros { grid-template-columns: repeat(2, 1fr); }
   .numero:nth-child(3) { border-left: 0; }
   .numero:nth-child(n + 3) { border-top: 1px solid var(--borda); }

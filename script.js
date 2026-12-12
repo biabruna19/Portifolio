@@ -32,6 +32,14 @@ const desenharIcones = (raiz = document) => raiz.querySelectorAll('i[data-icone]
 // =========================================
 const PROJETOS = [
   {
+    id: 'lume', nome: 'LUME · Assistente pessoal', tipo: 'web', rotulo: 'Web · PWA', ano: '2026', destaque: true, cheio: true,
+    resumo: 'App para organizar finanças, agenda, tarefas, hábitos e metas num lugar só.',
+    descricao: 'Assistente pessoal instalável no celular e no computador (PWA). Junta finanças, agenda e planejamento: lançamento rápido em texto ("Mercado 80 reais"), contas fixas que entram sozinhas, orçamento por categoria, dívidas com lembrete, plano do salário, tarefas, hábitos, rotinas, lista de compras e metas. Funciona sem internet e sincroniza com a nuvem quando tem conexão.',
+    destaques: ['Funciona offline e sincroniza com o Supabase', 'Banco PostgreSQL com segurança por linha (RLS) testada', 'Bloqueio com PIN ou Face ID/digital (WebAuthn)', 'Avisos no celular (Web Push) e listas compartilhadas', 'Dinheiro sempre em centavos inteiros, sem erro de arredondamento', 'Testes unitários (Vitest) e de ponta a ponta com acessibilidade (Playwright + axe)'],
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Supabase', 'PostgreSQL', 'PWA'],
+    site: 'https://lume-planner.vercel.app',
+  },
+  {
     id: 'eclat', nome: 'Éclat Joias', tipo: 'web', rotulo: 'Full stack', ano: '2026', destaque: true,
     resumo: 'Loja de joias full stack: site, API REST e banco PostgreSQL no ar.',
     descricao: 'E-commerce completo: vitrine com busca, produto com tamanho do anel e gravação, sacola, checkout, área do cliente e painel administrativo. Por trás, uma API REST em Node.js e TypeScript com PostgreSQL, que calcula preços e baixa o estoque em transação, publicada no Render com Docker.',
@@ -83,7 +91,7 @@ const PROJETOS = [
 
 const grade = document.getElementById('gradeProjetos');
 grade.innerHTML = PROJETOS.map((p) => `
-  <article class="projeto revelar spot ${p.destaque ? 'destaque' : ''}" data-tipo="${p.tipo}" data-id="${p.id}" tabindex="0" role="button" aria-label="Ver detalhes de ${p.nome}">
+  <article class="projeto revelar spot ${p.destaque ? 'destaque' : ''} ${p.cheio ? 'cheio' : ''}" data-tipo="${p.tipo}" data-id="${p.id}" tabindex="0" role="button" aria-label="Ver detalhes de ${p.nome}">
     <div class="projeto-foto">
       <img src="imagens/${p.id}.webp" alt="Tela do projeto ${p.nome}" loading="lazy">
       <span class="tipo">${p.rotulo}</span>
@@ -135,7 +143,7 @@ const abrirProjeto = (id) => {
       <ul class="stack">${p.stack.map((s) => `<li>${s}</li>`).join('')}</ul>
       <div class="botoes">
         <a class="btn btn-cheio" href="${p.site}" target="_blank" rel="noopener">Abrir o projeto ${icone('externo')}</a>
-        <a class="btn btn-vazado" href="${p.codigo}" target="_blank" rel="noopener">${icone('github')} Ver código</a>
+        ${p.codigo ? `<a class="btn btn-vazado" href="${p.codigo}" target="_blank" rel="noopener">${icone('github')} Ver código</a>` : ''}
         ${p.api ? `<a class="btn btn-vazado" href="${p.api}" target="_blank" rel="noopener">${icone('banco')} Documentação da API</a>` : ''}
       </div>
     </div>`;

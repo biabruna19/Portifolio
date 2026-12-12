@@ -56,6 +56,7 @@ Criação de sistemas e ferramentas digitais, com foco na automação de process
 
 | Projeto | O que é | Feito com | Links |
 |---|---|---|---|
+| **LUME · Assistente pessoal** | App (PWA) para organizar a vida: finanças com lançamento rápido em texto, contas fixas, orçamento e dívidas; agenda, tarefas, hábitos, rotinas, lista de compras e metas. Funciona **offline**, sincroniza com a nuvem e tem bloqueio por PIN ou Face ID | React, TypeScript, Tailwind CSS, Vite, Supabase, PostgreSQL | [app](https://lume-planner.vercel.app) |
 | **Éclat Joias** | Loja de joias **full stack**: site, API REST e banco no ar, com checkout, área do cliente e painel administrativo | Node.js, TypeScript, Express, PostgreSQL, Docker | [site](https://biabruna19.github.io/Eclat/) · [API](https://eclat-api-zlqb.onrender.com/docs) · [código](https://github.com/biabruna19/Eclat) |
 | **Orelinhas** | App para encontrar pets perdidos (TCC), com IA que identifica a raça pela foto | Flutter, Dart, Supabase | [app](https://biabruna19.github.io/orelinhas/) · [código](https://github.com/biabruna19/orelinhas) |
 | **Conexión Migratoria** | Portal de acolhimento a imigrantes, com conteúdo em vários idiomas | HTML, CSS, JavaScript | [site](https://biabruna19.github.io/Conexion-Migratoria/) · [código](https://github.com/biabruna19/Conexion-Migratoria) |

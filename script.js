@@ -37,7 +37,7 @@ const PROJETOS = [
     descricao: 'Assistente pessoal instalável no celular e no computador (PWA). Junta finanças, agenda e planejamento: lançamento rápido em texto ("Mercado 80 reais"), contas fixas que entram sozinhas, orçamento por categoria, dívidas com lembrete, plano do salário, tarefas, hábitos, rotinas, lista de compras e metas. Funciona sem internet e sincroniza com a nuvem quando tem conexão.',
     destaques: ['Funciona offline e sincroniza com o Supabase', 'Banco PostgreSQL com segurança por linha (RLS) testada', 'Bloqueio com PIN ou Face ID/digital (WebAuthn)', 'Avisos no celular (Web Push) e listas compartilhadas', 'Dinheiro sempre em centavos inteiros, sem erro de arredondamento', 'Testes unitários (Vitest) e de ponta a ponta com acessibilidade (Playwright + axe)'],
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Supabase', 'PostgreSQL', 'PWA'],
-    site: 'https://lume-planner.vercel.app',
+    site: 'https://lume-planner.vercel.app', codigo: 'https://github.com/biabruna19/Lume',
   },
   {
     id: 'eclat', nome: 'Éclat Joias', tipo: 'web', rotulo: 'Full stack', ano: '2026',

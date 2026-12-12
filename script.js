@@ -32,7 +32,7 @@ const desenharIcones = (raiz = document) => raiz.querySelectorAll('i[data-icone]
 // =========================================
 const PROJETOS = [
   {
-    id: 'lume', nome: 'LUME · Assistente pessoal', tipo: 'web', rotulo: 'Web · PWA', ano: '2026', destaque: true, cheio: true,
+    id: 'lume', nome: 'LUME · Assistente pessoal', tipo: 'web', rotulo: 'Web · PWA', ano: '2026',
     resumo: 'App para organizar finanças, agenda, tarefas, hábitos e metas num lugar só.',
     descricao: 'Assistente pessoal instalável no celular e no computador (PWA). Junta finanças, agenda e planejamento: lançamento rápido em texto ("Mercado 80 reais"), contas fixas que entram sozinhas, orçamento por categoria, dívidas com lembrete, plano do salário, tarefas, hábitos, rotinas, lista de compras e metas. Funciona sem internet e sincroniza com a nuvem quando tem conexão.',
     destaques: ['Funciona offline e sincroniza com o Supabase', 'Banco PostgreSQL com segurança por linha (RLS) testada', 'Bloqueio com PIN ou Face ID/digital (WebAuthn)', 'Avisos no celular (Web Push) e listas compartilhadas', 'Dinheiro sempre em centavos inteiros, sem erro de arredondamento', 'Testes unitários (Vitest) e de ponta a ponta com acessibilidade (Playwright + axe)'],
@@ -40,7 +40,7 @@ const PROJETOS = [
     site: 'https://lume-planner.vercel.app',
   },
   {
-    id: 'eclat', nome: 'Éclat Joias', tipo: 'web', rotulo: 'Full stack', ano: '2026', destaque: true,
+    id: 'eclat', nome: 'Éclat Joias', tipo: 'web', rotulo: 'Full stack', ano: '2026',
     resumo: 'Loja de joias full stack: site, API REST e banco PostgreSQL no ar.',
     descricao: 'E-commerce completo: vitrine com busca, produto com tamanho do anel e gravação, sacola, checkout, área do cliente e painel administrativo. Por trás, uma API REST em Node.js e TypeScript com PostgreSQL, que calcula preços e baixa o estoque em transação, publicada no Render com Docker.',
     destaques: ['API REST em Node.js, TypeScript e Express', 'PostgreSQL com Prisma e migrations', 'Login com JWT e senhas com bcrypt', 'Estoque baixado em transação (sem venda dupla)', '40 testes da API + testes de ponta a ponta', 'Docker, CI no GitHub Actions e deploy no Render'],
@@ -48,7 +48,7 @@ const PROJETOS = [
     site: 'https://biabruna19.github.io/Eclat/', codigo: 'https://github.com/biabruna19/Eclat', api: 'https://eclat-api-zlqb.onrender.com/docs',
   },
   {
-    id: 'orelinhas', nome: 'Orelinhas', tipo: 'flutter', rotulo: 'Flutter · TCC', ano: '2026', destaque: true,
+    id: 'orelinhas', nome: 'Orelinhas', tipo: 'flutter', rotulo: 'Flutter · TCC', ano: '2026',
     resumo: 'App para reencontrar pets perdidos, com IA que reconhece a raça.',
     descricao: 'Meu TCC. Mural de pets perdidos e encontrados com mapa, cadastro com foto e uma IA que sugere a raça pela imagem e avisa o dono quando alguém cadastra um pet parecido.',
     destaques: ['Identificação de raça pela foto', 'Aviso automático para o dono', 'Mapa com o último local visto', 'Login e perfil do usuário'],
@@ -110,7 +110,8 @@ const ajustarGrade = () => {
   vis.forEach((c) => c.classList.remove('meio', 'largo'));
   const comuns = vis.filter((c) => !c.classList.contains('destaque'));
   const sobra = comuns.length % 3;
-  if (sobra === 1) comuns.at(-1).classList.add('largo');
+  if (sobra === 1 && comuns.length >= 4) comuns.slice(-4).forEach((c) => c.classList.add('meio'));
+  else if (sobra === 1) comuns.at(-1).classList.add('largo');
   if (sobra === 2) comuns.slice(-2).forEach((c) => c.classList.add('meio'));
 };
 ajustarGrade();

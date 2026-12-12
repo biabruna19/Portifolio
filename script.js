@@ -115,18 +115,39 @@ const ajustarGrade = () => {
 };
 ajustarGrade();
 
-// filtros
+// filtros + "ver mais": mostra só os 3 primeiros até a pessoa pedir o resto
+const LIMITE = 3;
+let filtro = 'todos';
+let tudo = false;
+const verMais = document.getElementById('verMais');
+const aplicar = (animar) => {
+  let n = 0;
+  grade.querySelectorAll('.projeto').forEach((card) => {
+    const doTipo = filtro === 'todos' || card.dataset.tipo === filtro;
+    const mostra = doTipo && (tudo || n < LIMITE);
+    if (doTipo) n++;
+    const estava = !card.classList.contains('escondido');
+    card.classList.toggle('escondido', !mostra);
+    if (mostra && (animar || !estava)) { card.classList.remove('visivel'); card.style.setProperty('--atraso', `${(n - 1) % LIMITE * 0.06}s`); requestAnimationFrame(() => requestAnimationFrame(() => card.classList.add('visivel'))); }
+    card.classList.toggle('destaque', filtro === 'todos' && !!PROJETOS.find((p) => p.id === card.dataset.id).destaque);
+  });
+  verMais.hidden = n <= LIMITE;
+  verMais.querySelector('span').textContent = tudo ? 'Ver menos' : `Ver mais projetos (${n - LIMITE})`;
+  verMais.setAttribute('aria-expanded', String(tudo));
+  ajustarGrade();
+};
 document.querySelectorAll('.filtros button').forEach((b) => b.addEventListener('click', () => {
   document.querySelectorAll('.filtros button').forEach((x) => x.classList.toggle('ativo', x === b));
-  const f = b.dataset.filtro;
-  grade.querySelectorAll('.projeto').forEach((card, i) => {
-    const mostra = f === 'todos' || card.dataset.tipo === f;
-    card.classList.toggle('escondido', !mostra);
-    if (mostra) { card.classList.remove('visivel'); card.style.setProperty('--atraso', `${i * 0.06}s`); requestAnimationFrame(() => requestAnimationFrame(() => card.classList.add('visivel'))); }
-    card.classList.toggle('destaque', f === 'todos' && !!PROJETOS.find((p) => p.id === card.dataset.id).destaque);
-  });
-  ajustarGrade();
+  filtro = b.dataset.filtro;
+  tudo = false;
+  aplicar(true);
 }));
+verMais.addEventListener('click', () => {
+  tudo = !tudo;
+  aplicar(false);
+  if (!tudo) document.getElementById('projetos').scrollIntoView({ behavior: 'smooth' });
+});
+aplicar(false);
 
 // janela de detalhes
 const janela = document.getElementById('janelaProjeto');
